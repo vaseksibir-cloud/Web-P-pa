@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rezervace pípy</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>Rezervace výčepní pípy</h1>
+      <p>Naplánujte oslavu bez starostí. Vyplňte formulář a my se vám ozveme.</p>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Rezervační formulář</h2>
+        <form id="reservationForm" novalidate>
+          <div class="grid">
+            <label>
+              Jméno a příjmení
+              <input type="text" name="name" required placeholder="Jan Novák" />
+            </label>
+
+            <label>
+              E-mail
+              <input type="email" name="email" required placeholder="jan@email.cz" />
+            </label>
+
+            <label>
+              Telefon
+              <input type="tel" name="phone" required placeholder="+420 777 000 111" />
+            </label>
+
+            <label>
+              Datum akce
+              <input type="date" name="date" required />
+            </label>
+
+            <label>
+              Typ pípy
+              <select name="tapType" required>
+                <option value="">Vyberte typ</option>
+                <option>Kontaktní</option>
+                <option>Kompresorová</option>
+                <option>Mobilní vozík</option>
+              </select>
+            </label>
+
+            <label>
+              Místo konání
+              <input type="text" name="location" required placeholder="Praha" />
+            </label>
+          </div>
+
+          <label>
+            Poznámka
+            <textarea
+              name="note"
+              rows="4"
+              placeholder="Počet hostů, preferovaná značka piva, čas doručení…"
+            ></textarea>
+          </label>
+
+          <button type="submit">Odeslat rezervaci</button>
+          <p id="status" class="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="card info">
+        <h2>Proč rezervovat u nás</h2>
+        <ul>
+          <li>✅ Dovoz po celé ČR</li>
+          <li>✅ Školení k obsluze zdarma</li>
+          <li>✅ Servis na telefonu 24/7 během akce</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
